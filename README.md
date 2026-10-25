@@ -1,3 +1,13 @@
+## Français
+
+Application open source New Expensify, une plateforme de collaboration financière centrée sur la messagerie. Exemple : lancer l’application et explorer les flux de dépenses et de collaboration en environnement de développement.
+
+## English
+
+New Expensify open-source app, a financial collaboration platform centered on chat. Example: run the app and explore expense and collaboration flows in a development environment.
+
+---
+
 <div align="center">
     <a href="https://new.expensify.com">
         <img src="https://raw.githubusercontent.com/Expensify/App/main/web/favicon.png" width="64" height="64" alt="New Expensify Icon">
